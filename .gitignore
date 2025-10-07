@@ -1,0 +1,19 @@
+# Java / Gradle
+.gradle/
+build/
+bin/
+out/
+*.class
+*.log
+
+# IntelliJ / VSCode
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+
+# Local database
+~/.pharmabot/
+db/pharmabot.db
