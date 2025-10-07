@@ -1,0 +1,5 @@
+apply plugin: 'java-library'
+
+dependencies {
+  api 'org.xerial:sqlite-jdbc:3.46.0.0'
+}
